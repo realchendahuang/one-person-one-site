@@ -449,5 +449,12 @@
     "region": "Canada",
     "tags": ["blog", "portfolio", "writer", "developer", "open-source"],
     "feed": "https://schlaflied-room.work/rss.xml"
-  }
-]
+  },  {
+    "name": "Shivam Mahajan",
+    "url": "https://shivammahajan.com",
+    "owner": "Shivam Mahajan",
+    "description": "Pokedex-inspired developer portfolio with a public roster anyone can join and a daily coding journal.",
+    "languages": ["en"],
+    "region": "India",
+    "tags": ["portfolio", "developer"]
+  }]
